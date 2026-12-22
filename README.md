@@ -3,8 +3,8 @@
 A two-part **Microsoft Excel** portfolio exploring **32,672 global data job postings** across **10 core job titles**, **111 countries**, and **5 employment types**. This repository pairs an **interactive salary benchmarking dashboard** with a **Power Pivot market & skills analysis workbook**.
 
 > ### Check Out My Work!
-> * **Project 1 (Interactive Salary Dashboard):** - (Project_1-Dashboard)
-> * **Project 2 (Job Market & Skills Analysis):** - (Project_2-Analysis)
+> * **Project 1 (Interactive Salary Dashboard):** -(Project_1-Dashboard)
+> * **Project 2 (Job Market & Skills Analysis):** -(Project_2-Analysis)
 
 ---
 
@@ -12,7 +12,7 @@ A two-part **Microsoft Excel** portfolio exploring **32,672 global data job post
 
 An interactive, user-protected **Microsoft Excel** dashboard that lets users filter by **Job Title**, **Country**, and **Employment Type** via validated dropdowns to instantly inspect median salary benchmarks, top hiring platforms, and posting counts.
 
-![Data Science Salary Dashboard Overview]([assets/1_Salary_Dashboard_Final_Dashboard.jpg](https://github.com/KingofHell-prog/Excel_Projects-Data-Analytics/blob/main/Images/1_Salary_Dashboard.png))
+![Data Science Salary Dashboard Overview](https://github.com/KingofHell-prog/Excel_Projects-Data-Analytics/blob/main/Images/1_Salary_Dashboard.png)
 
 ### Key Features & Excel Architecture
 * **Dynamic Multi-Criteria Filtering:** Driven by Named Ranges, Data Validation dropdowns (`Job Title`, `Country`, `Type`), `XLOOKUP`, `COUNTIFS`, and conditional `MEDIAN(IF)` array formulas.
